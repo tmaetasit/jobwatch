@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 40,
+  "JobBKK": 41,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -38,6 +38,7 @@
   "ธนบุรีพานิชผู้แทนจำหน่ายรถยนต์เมอร์เซเดสเบนซ์และศูนย์บริการอย่างเป็นทางการ|เจ้าหน้าที่วิเคราะห์ข้อมูลธุรกิจ(businessanalyst)": "2026-11-11",
   "พลาสติคและหีบห่อไทย|supplychainbusinessanalyst(1-yearcontract)": "2026-11-20",
   "ฟิลลิปประกันชีวิต|businessanalyst": "2026-11-10",
+  "อีเว้นท์ไทย|businessanalyst": "2026-12-04",
   "อโยเดีย|businessanalyst": "2026-11-20",
   "ฮั่วเซ่งเฮงคอมโมดิทัซ|businessanalyst": "2026-12-03",
   "เมโทรซิสเต็มส์คอร์ปอเรชั่น|system&businessanalyst(outsource)": "2026-11-23",
@@ -314,6 +315,7 @@
   "JobThai:1992457": "2026-12-02",
   "JobThai:1992977": "2026-12-03",
   "JobThai:1993178": "2026-12-03",
+  "JobThai:1993652": "2026-12-04",
   "JobThai:843893": "2026-11-19",
   "JobThai:954850": "2026-11-10",
   "JobTopGun:j11391-593": "2026-11-23",
@@ -548,18 +550,18 @@
   },
   "2026-12-04": {
    "JobBKK": {
-    "fail": 1,
+    "fail": 2,
     "ok": 0,
     "sent": 0
    },
    "JobThai": {
     "fail": 0,
-    "ok": 1,
-    "sent": 0
+    "ok": 2,
+    "sent": 1
    },
    "JobTopGun": {
     "fail": 0,
-    "ok": 1,
+    "ok": 2,
     "sent": 0
    }
   }
