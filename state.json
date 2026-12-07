@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 50,
+  "JobBKK": 51,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -21,6 +21,7 @@
  "fingerprints": {
   "12พย69|productowner/businessanalyst": "2026-11-12",
   "alignsolution|businessanalyst": "2026-11-19",
+  "blockfint|businessanalyst(banking)": "2026-12-08",
   "dynamicsmotion|businessanalyst(ba)(flexibletime-เลือกเวลางานได้เองทุกวัน)": "2026-11-11",
   "easybuy|businessanalyst": "2026-11-12",
   "geniussoft|businessanalyst": "2026-11-12",
@@ -38,9 +39,11 @@
   "ธนบุรีพานิชผู้แทนจำหน่ายรถยนต์เมอร์เซเดสเบนซ์และศูนย์บริการอย่างเป็นทางการ|เจ้าหน้าที่วิเคราะห์ข้อมูลธุรกิจ(businessanalyst)": "2026-11-11",
   "พลาสติคและหีบห่อไทย|supplychainbusinessanalyst(1-yearcontract)": "2026-11-20",
   "ฟิลลิปประกันชีวิต|businessanalyst": "2026-11-10",
+  "อาร์เทอรีพาร์ทเนอร์|businessanalyst": "2026-12-08",
   "อีเว้นท์ไทย|businessanalyst": "2026-12-04",
   "อโยเดีย|businessanalyst": "2026-11-20",
   "ฮั่วเซ่งเฮงคอมโมดิทัซ|businessanalyst": "2026-12-03",
+  "เคาน์เตอร์เซอร์วิส|businessanalyst-systemanalyst(it)": "2026-12-08",
   "เมโทรซิสเต็มส์คอร์ปอเรชั่น|system&businessanalyst(outsource)": "2026-11-23",
   "เอซิสโปรเฟสชั่นนัลเซ็นเตอร์|cybersecurityconsultant": "2026-11-11",
   "แลนซิ่งบิสสิเนสซิสเต็มส์|businessanalyst(contarct)": "2026-12-03",
@@ -109,6 +112,7 @@
   "JobThai:1382895": "2026-11-10",
   "JobThai:1412771": "2026-11-30",
   "JobThai:1441087": "2026-11-10",
+  "JobThai:1443470": "2026-12-08",
   "JobThai:1443579": "2026-11-18",
   "JobThai:1446845": "2026-11-14",
   "JobThai:1457391": "2026-11-30",
@@ -172,6 +176,7 @@
   "JobThai:1879403": "2026-11-30",
   "JobThai:1883844": "2026-11-17",
   "JobThai:1885098": "2026-11-14",
+  "JobThai:1886583": "2026-12-08",
   "JobThai:1888543": "2026-11-15",
   "JobThai:1893616": "2026-12-02",
   "JobThai:1895792": "2026-11-11",
@@ -194,6 +199,7 @@
   "JobThai:1919449": "2026-12-06",
   "JobThai:1922971": "2026-12-03",
   "JobThai:1924071": "2026-11-10",
+  "JobThai:1924948": "2026-12-08",
   "JobThai:1925030": "2026-12-07",
   "JobThai:1925056": "2026-11-16",
   "JobThai:1925580": "2026-11-30",
@@ -328,6 +334,7 @@
   "JobThai:1989999": "2026-11-27",
   "JobThai:1990197": "2026-11-29",
   "JobThai:1990260": "2026-11-29",
+  "JobThai:1990370": "2026-12-08",
   "JobThai:1990767": "2026-12-03",
   "JobThai:1990854": "2026-11-30",
   "JobThai:1991324": "2026-11-30",
@@ -424,6 +431,7 @@
   "JobTopGun:j302-880": "2026-11-10",
   "JobTopGun:j302-961": "2026-11-10",
   "JobTopGun:j303248-1": "2026-12-01",
+  "JobTopGun:j303251-1": "2026-12-08",
   "JobTopGun:j306-253": "2026-11-11",
   "JobTopGun:j31033-64": "2026-11-10",
   "JobTopGun:j31033-69": "2026-11-23",
@@ -453,23 +461,6 @@
   "JobTopGun:j874-1963": "2026-11-12"
  },
  "stats": {
-  "2026-11-30": {
-   "JobBKK": {
-    "fail": 3,
-    "ok": 0,
-    "sent": 0
-   },
-   "JobThai": {
-    "fail": 0,
-    "ok": 3,
-    "sent": 1
-   },
-   "JobTopGun": {
-    "fail": 0,
-    "ok": 3,
-    "sent": 0
-   }
-  },
   "2026-12-01": {
    "JobBKK": {
     "fail": 2,
@@ -587,6 +578,23 @@
     "fail": 0,
     "ok": 3,
     "sent": 0
+   }
+  },
+  "2026-12-08": {
+   "JobBKK": {
+    "fail": 1,
+    "ok": 0,
+    "sent": 0
+   },
+   "JobThai": {
+    "fail": 0,
+    "ok": 1,
+    "sent": 2
+   },
+   "JobTopGun": {
+    "fail": 0,
+    "ok": 1,
+    "sent": 1
    }
   }
  }
