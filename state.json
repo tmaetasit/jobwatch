@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 53,
+  "JobBKK": 54,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -44,12 +44,13 @@
   "อโยเดีย|businessanalyst": "2026-11-20",
   "ฮั่วเซ่งเฮงคอมโมดิทัซ|businessanalyst": "2026-12-03",
   "เคาน์เตอร์เซอร์วิส|businessanalyst-systemanalyst(it)": "2026-12-08",
+  "เคแอลเอ็นโลจิสติคส์ประเทศไทย|businessanalyst(it)": "2026-12-09",
   "เมโทรซิสเต็มส์คอร์ปอเรชั่น|system&businessanalyst(outsource)": "2026-11-23",
   "เอซิสโปรเฟสชั่นนัลเซ็นเตอร์|cybersecurityconsultant": "2026-11-11",
   "แลนซิ่งบิสสิเนสซิสเต็มส์|businessanalyst(contarct)": "2026-12-03",
   "ไซเบอร์ตรอน|cybersecurityanalyst(usecasedeveloper)": "2026-11-11"
  },
- "last_summary": "2026-12-08",
+ "last_summary": "2026-12-09",
  "seen": {
   "JobBKK:1003482": "2026-11-10",
   "JobBKK:1008203": "2026-11-10",
@@ -349,6 +350,7 @@
   "JobThai:1993652": "2026-12-04",
   "JobThai:1994303": "2026-12-08",
   "JobThai:1994439": "2026-12-08",
+  "JobThai:1994675": "2026-12-09",
   "JobThai:843893": "2026-11-19",
   "JobThai:954850": "2026-11-10",
   "JobTopGun:j11391-593": "2026-11-23",
@@ -587,18 +589,18 @@
   },
   "2026-12-09": {
    "JobBKK": {
-    "fail": 1,
+    "fail": 2,
     "ok": 0,
     "sent": 0
    },
    "JobThai": {
     "fail": 0,
-    "ok": 1,
-    "sent": 0
+    "ok": 2,
+    "sent": 1
    },
    "JobTopGun": {
     "fail": 0,
-    "ok": 1,
+    "ok": 2,
     "sent": 0
    }
   }
