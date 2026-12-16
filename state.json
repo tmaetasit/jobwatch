@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 64,
+  "JobBKK": 65,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -51,7 +51,7 @@
   "แลนซิ่งบิสสิเนสซิสเต็มส์|businessanalyst(contarct)": "2026-12-03",
   "ไซเบอร์ตรอน|cybersecurityanalyst(usecasedeveloper)": "2026-11-11"
  },
- "last_summary": "2026-12-15",
+ "last_summary": "2026-12-16",
  "seen": {
   "JobBKK:1003482": "2026-11-10",
   "JobBKK:1008203": "2026-11-10",
@@ -286,6 +286,8 @@
   "JobThai:1975135": "2026-11-12",
   "JobThai:1975151": "2026-11-10",
   "JobThai:1975178": "2026-11-10",
+  "JobThai:1975563": "2026-12-16",
+  "JobThai:1975565": "2026-12-16",
   "JobThai:1975708": "2026-11-15",
   "JobThai:1976297": "2026-11-13",
   "JobThai:1976398": "2026-11-30",
@@ -490,23 +492,6 @@
   "JobTopGun:j874-1963": "2026-11-12"
  },
  "stats": {
-  "2026-12-08": {
-   "JobBKK": {
-    "fail": 2,
-    "ok": 0,
-    "sent": 0
-   },
-   "JobThai": {
-    "fail": 0,
-    "ok": 2,
-    "sent": 2
-   },
-   "JobTopGun": {
-    "fail": 0,
-    "ok": 2,
-    "sent": 1
-   }
-  },
   "2026-12-09": {
    "JobBKK": {
     "fail": 2,
@@ -623,6 +608,23 @@
    "JobTopGun": {
     "fail": 0,
     "ok": 2,
+    "sent": 0
+   }
+  },
+  "2026-12-16": {
+   "JobBKK": {
+    "fail": 1,
+    "ok": 0,
+    "sent": 0
+   },
+   "JobThai": {
+    "fail": 0,
+    "ok": 1,
+    "sent": 0
+   },
+   "JobTopGun": {
+    "fail": 0,
+    "ok": 1,
     "sent": 0
    }
   }
