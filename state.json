@@ -13,8 +13,8 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 65,
-  "JobThai": 0,
+  "JobBKK": 66,
+  "JobThai": 1,
   "JobTopGun": 0,
   "JobsDB": 1
  },
@@ -492,23 +492,6 @@
   "JobTopGun:j874-1963": "2026-11-12"
  },
  "stats": {
-  "2026-12-09": {
-   "JobBKK": {
-    "fail": 2,
-    "ok": 0,
-    "sent": 0
-   },
-   "JobThai": {
-    "fail": 0,
-    "ok": 2,
-    "sent": 1
-   },
-   "JobTopGun": {
-    "fail": 0,
-    "ok": 2,
-    "sent": 0
-   }
-  },
   "2026-12-10": {
    "JobBKK": {
     "fail": 2,
@@ -620,6 +603,23 @@
    "JobThai": {
     "fail": 0,
     "ok": 1,
+    "sent": 0
+   },
+   "JobTopGun": {
+    "fail": 0,
+    "ok": 1,
+    "sent": 0
+   }
+  },
+  "2026-12-17": {
+   "JobBKK": {
+    "fail": 1,
+    "ok": 0,
+    "sent": 0
+   },
+   "JobThai": {
+    "fail": 1,
+    "ok": 0,
     "sent": 0
    },
    "JobTopGun": {
