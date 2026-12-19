@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 79,
+  "JobBKK": 80,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -621,18 +621,18 @@
   },
   "2026-12-19": {
    "JobBKK": {
-    "fail": 5,
+    "fail": 6,
     "ok": 0,
     "sent": 0
    },
    "JobThai": {
     "fail": 0,
-    "ok": 5,
+    "ok": 6,
     "sent": 0
    },
    "JobTopGun": {
     "fail": 0,
-    "ok": 5,
+    "ok": 6,
     "sent": 0
    }
   }
