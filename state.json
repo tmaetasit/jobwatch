@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 93,
+  "JobBKK": 94,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -46,6 +46,7 @@
   "อีเว้นท์ไทย|businessanalyst": "2026-12-04",
   "อโยเดีย|businessanalyst": "2026-11-20",
   "ฮั่วเซ่งเฮงคอมโมดิทัซ|businessanalyst": "2026-12-03",
+  "เครือไทยฟู้ดส์กรุ๊ป|businessanalyst": "2026-12-22",
   "เคาน์เตอร์เซอร์วิส|businessanalyst-systemanalyst(it)": "2026-12-08",
   "เคแอลเอ็นโลจิสติคส์ประเทศไทย|businessanalyst(it)": "2026-12-09",
   "เมโทรซิสเต็มส์คอร์ปอเรชั่น|system&businessanalyst(outsource)": "2026-11-23",
@@ -393,6 +394,7 @@
   "JobThai:1999232": "2026-12-22",
   "JobThai:1999382": "2026-12-22",
   "JobThai:1999434": "2026-12-22",
+  "JobThai:1999514": "2026-12-22",
   "JobThai:843893": "2026-11-19",
   "JobThai:882942": "2026-12-13",
   "JobThai:954850": "2026-11-10",
@@ -638,18 +640,18 @@
   },
   "2026-12-22": {
    "JobBKK": {
-    "fail": 3,
+    "fail": 4,
     "ok": 0,
     "sent": 0
    },
    "JobThai": {
     "fail": 0,
-    "ok": 3,
-    "sent": 2
+    "ok": 4,
+    "sent": 3
    },
    "JobTopGun": {
     "fail": 0,
-    "ok": 3,
+    "ok": 4,
     "sent": 0
    }
   }
