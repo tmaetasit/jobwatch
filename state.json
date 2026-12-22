@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 92,
+  "JobBKK": 93,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -37,6 +37,7 @@
   "ซินเน็คประเทศไทย|itbusinessanalyst": "2026-11-24",
   "ดับบลิวเอสโอแอล|businessanalyst(ba)": "2026-11-11",
   "ทีคิวเอ็มอินชัวร์รันส์โบรคเกอร์tqm|databusinessanalyst": "2026-11-25",
+  "ทีซีซีเทคโนโลยี|businessanalyst(manutechproject)": "2026-12-22",
   "ทีบีเอ็นคอร์ปอเรชั่น|businessanalyst(n2nlendingsolution)": "2026-11-23",
   "ธนบุรีพานิชผู้แทนจำหน่ายรถยนต์เมอร์เซเดสเบนซ์และศูนย์บริการอย่างเป็นทางการ|เจ้าหน้าที่วิเคราะห์ข้อมูลธุรกิจ(businessanalyst)": "2026-11-11",
   "พลาสติคและหีบห่อไทย|supplychainbusinessanalyst(1-yearcontract)": "2026-11-20",
@@ -48,11 +49,12 @@
   "เคาน์เตอร์เซอร์วิส|businessanalyst-systemanalyst(it)": "2026-12-08",
   "เคแอลเอ็นโลจิสติคส์ประเทศไทย|businessanalyst(it)": "2026-12-09",
   "เมโทรซิสเต็มส์คอร์ปอเรชั่น|system&businessanalyst(outsource)": "2026-11-23",
+  "เวิลด์อินฟินิตี้|เจ้าหน้าที่ด้านcybersecurity": "2026-12-22",
   "เอซิสโปรเฟสชั่นนัลเซ็นเตอร์|cybersecurityconsultant": "2026-11-11",
   "แลนซิ่งบิสสิเนสซิสเต็มส์|businessanalyst(contarct)": "2026-12-03",
   "ไซเบอร์ตรอน|cybersecurityanalyst(usecasedeveloper)": "2026-11-11"
  },
- "last_summary": "2026-12-21",
+ "last_summary": "2026-12-22",
  "seen": {
   "JobBKK:1003482": "2026-11-10",
   "JobBKK:1008203": "2026-11-10",
@@ -387,6 +389,10 @@
   "JobThai:1998312": "2026-12-18",
   "JobThai:1998912": "2026-12-21",
   "JobThai:1999138": "2026-12-22",
+  "JobThai:1999195": "2026-12-22",
+  "JobThai:1999232": "2026-12-22",
+  "JobThai:1999382": "2026-12-22",
+  "JobThai:1999434": "2026-12-22",
   "JobThai:843893": "2026-11-19",
   "JobThai:882942": "2026-12-13",
   "JobThai:954850": "2026-11-10",
@@ -477,6 +483,7 @@
   "JobTopGun:j302-866": "2026-11-10",
   "JobTopGun:j302-880": "2026-11-10",
   "JobTopGun:j302-961": "2026-11-10",
+  "JobTopGun:j3030-104": "2026-12-22",
   "JobTopGun:j303248-1": "2026-12-01",
   "JobTopGun:j303251-1": "2026-12-08",
   "JobTopGun:j306-253": "2026-11-11",
@@ -631,18 +638,18 @@
   },
   "2026-12-22": {
    "JobBKK": {
-    "fail": 2,
+    "fail": 3,
     "ok": 0,
     "sent": 0
    },
    "JobThai": {
     "fail": 0,
-    "ok": 2,
-    "sent": 0
+    "ok": 3,
+    "sent": 2
    },
    "JobTopGun": {
     "fail": 0,
-    "ok": 2,
+    "ok": 3,
     "sent": 0
    }
   }
