@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 104,
+  "JobBKK": 105,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -22,6 +22,8 @@
   "12พย69|productowner/businessanalyst": "2026-11-12",
   "alignsolution|businessanalyst": "2026-11-19",
   "blockfint|businessanalyst(banking)": "2026-12-08",
+  "businessanalystit|businessanalyst(it)": "2026-12-25",
+  "buzzebees|businessanalyst": "2026-12-25",
   "dynamicsmotion|businessanalyst(ba)(flexibletime-เลือกเวลางานได้เองทุกวัน)": "2026-11-11",
   "easybuy|businessanalyst": "2026-11-12",
   "geniussoft|businessanalyst": "2026-11-12",
@@ -60,7 +62,7 @@
   "แลนซิ่งบิสสิเนสซิสเต็มส์|businessanalyst(contarct)": "2026-12-03",
   "ไซเบอร์ตรอน|cybersecurityanalyst(usecasedeveloper)": "2026-11-11"
  },
- "last_summary": "2026-12-24",
+ "last_summary": "2026-12-25",
  "seen": {
   "JobBKK:1003482": "2026-11-10",
   "JobBKK:1008203": "2026-11-10",
@@ -139,6 +141,7 @@
   "JobThai:1488455": "2026-11-30",
   "JobThai:1490827": "2026-11-22",
   "JobThai:1555765": "2026-11-14",
+  "JobThai:1577648": "2026-12-25",
   "JobThai:1590686": "2026-11-10",
   "JobThai:1615406": "2026-11-10",
   "JobThai:1638185": "2026-11-28",
@@ -460,6 +463,7 @@
   "JobTopGun:j21343-10460": "2026-11-10",
   "JobTopGun:j21343-10651": "2026-11-10",
   "JobTopGun:j21364-167": "2026-11-10",
+  "JobTopGun:j21364-193": "2026-12-25",
   "JobTopGun:j21364-199": "2026-11-10",
   "JobTopGun:j21700-178": "2026-11-10",
   "JobTopGun:j221403-37": "2026-11-10",
@@ -515,6 +519,9 @@
   "JobTopGun:j332-881": "2026-11-15",
   "JobTopGun:j3482-205": "2026-11-10",
   "JobTopGun:j3482-220": "2026-11-10",
+  "JobTopGun:j352-177": "2026-12-25",
+  "JobTopGun:j352-178": "2026-12-25",
+  "JobTopGun:j352-179": "2026-12-25",
   "JobTopGun:j396-944": "2026-11-10",
   "JobTopGun:j396-963": "2026-11-10",
   "JobTopGun:j3970-280": "2026-11-17",
@@ -662,19 +669,19 @@
   },
   "2026-12-25": {
    "JobBKK": {
-    "fail": 2,
+    "fail": 3,
     "ok": 0,
     "sent": 0
    },
    "JobThai": {
     "fail": 0,
-    "ok": 2,
-    "sent": 0
+    "ok": 3,
+    "sent": 1
    },
    "JobTopGun": {
     "fail": 0,
-    "ok": 2,
-    "sent": 0
+    "ok": 3,
+    "sent": 1
    }
   }
  }
