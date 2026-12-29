@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 122,
+  "JobBKK": 123,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -512,6 +512,7 @@
   "JobTopGun:j253309-218": "2026-11-11",
   "JobTopGun:j253309-219": "2026-11-11",
   "JobTopGun:j253309-226": "2026-11-20",
+  "JobTopGun:j254464-107": "2026-12-30",
   "JobTopGun:j254468-189": "2026-11-15",
   "JobTopGun:j257419-101": "2026-12-18",
   "JobTopGun:j263914-11": "2026-11-14",
@@ -564,23 +565,6 @@
   "JobTopGun:j874-1963": "2026-11-12"
  },
  "stats": {
-  "2026-12-22": {
-   "JobBKK": {
-    "fail": 4,
-    "ok": 0,
-    "sent": 0
-   },
-   "JobThai": {
-    "fail": 0,
-    "ok": 4,
-    "sent": 3
-   },
-   "JobTopGun": {
-    "fail": 0,
-    "ok": 4,
-    "sent": 0
-   }
-  },
   "2026-12-23": {
    "JobBKK": {
     "fail": 4,
@@ -697,6 +681,23 @@
    "JobTopGun": {
     "fail": 0,
     "ok": 3,
+    "sent": 0
+   }
+  },
+  "2026-12-30": {
+   "JobBKK": {
+    "fail": 1,
+    "ok": 0,
+    "sent": 0
+   },
+   "JobThai": {
+    "fail": 0,
+    "ok": 1,
+    "sent": 0
+   },
+   "JobTopGun": {
+    "fail": 0,
+    "ok": 1,
     "sent": 0
    }
   }
