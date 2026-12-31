@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 129,
+  "JobBKK": 130,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -263,6 +263,7 @@
   "JobThai:1947479": "2026-11-15",
   "JobThai:1949969": "2026-11-14",
   "JobThai:1950395": "2026-11-30",
+  "JobThai:1951513": "2026-12-31",
   "JobThai:1951748": "2026-11-10",
   "JobThai:1951983": "2026-11-29",
   "JobThai:1953307": "2026-11-19",
@@ -696,18 +697,18 @@
   },
   "2026-12-31": {
    "JobBKK": {
-    "fail": 3,
+    "fail": 4,
     "ok": 0,
     "sent": 0
    },
    "JobThai": {
     "fail": 0,
-    "ok": 3,
+    "ok": 4,
     "sent": 0
    },
    "JobTopGun": {
     "fail": 0,
-    "ok": 3,
+    "ok": 4,
     "sent": 0
    }
   }
