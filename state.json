@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 131,
+  "JobBKK": 132,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -30,6 +30,7 @@
   "kstonerporation|cybersecurityengineer": "2026-11-20",
   "planetmmunicationsasia|cybersecurityengineer(ยินดีรับบัณฑิตใหม่)": "2026-11-18",
   "protosstechnology|businessanalyst": "2026-12-23",
+  "siametricsnsulting|businessanalyst": "2027-01-01",
   "skyict|cybersecurityofficer": "2026-11-18",
   "thairathgroup|businessanalyst(thairathlogistics)": "2026-12-18",
   "thinknet|businessanalyst(ba)-wfh95%+office5%": "2026-11-10",
@@ -38,6 +39,7 @@
   "กรุงเทพประกันชีวิต|itbusinessanalyst(ba)": "2026-12-23",
   "คอมเซเว่น|businessanalyst(operationsupport/flowdesign&businessprocess)(so00035220)": "2026-12-10",
   "จัสมินอินเตอร์เนชั่นแนลและในเครือ|cybersecurityengineer(csoctier1)": "2026-12-03",
+  "จัสมินอินเตอร์เนชั่นแนลและในเครือ|cybersecurityspecialist(csoc)": "2027-01-01",
   "ช็อคโก้คาร์ดเอ็นเตอร์ไพรส์|businessanalyst": "2026-11-30",
   "ซินเน็คประเทศไทย|itbusinessanalyst": "2026-11-24",
   "ดับบลิวเอสโอแอล|businessanalyst(ba)": "2026-11-11",
@@ -228,6 +230,7 @@
   "JobThai:1911547": "2026-11-15",
   "JobThai:1913445": "2026-11-19",
   "JobThai:1913879": "2026-11-29",
+  "JobThai:1914322": "2027-01-01",
   "JobThai:1914328": "2026-11-10",
   "JobThai:1914388": "2026-11-10",
   "JobThai:1914601": "2026-11-16",
@@ -323,6 +326,7 @@
   "JobThai:1975563": "2026-12-16",
   "JobThai:1975565": "2026-12-16",
   "JobThai:1975708": "2026-11-15",
+  "JobThai:1975760": "2027-01-01",
   "JobThai:1976297": "2026-11-13",
   "JobThai:1976398": "2026-11-30",
   "JobThai:1976401": "2026-11-30",
@@ -702,18 +706,18 @@
   },
   "2027-01-01": {
    "JobBKK": {
-    "fail": 1,
+    "fail": 2,
     "ok": 0,
     "sent": 0
    },
    "JobThai": {
     "fail": 0,
-    "ok": 1,
-    "sent": 0
+    "ok": 2,
+    "sent": 2
    },
    "JobTopGun": {
     "fail": 0,
-    "ok": 1,
+    "ok": 2,
     "sent": 0
    }
   }
