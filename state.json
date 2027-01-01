@@ -13,7 +13,7 @@
   "JobTopGun": false
  },
  "failures": {
-  "JobBKK": 134,
+  "JobBKK": 135,
   "JobThai": 0,
   "JobTopGun": 0,
   "JobsDB": 1
@@ -61,6 +61,7 @@
   "เคแอลเอ็นโลจิสติคส์ประเทศไทย|businessanalyst(it)": "2026-12-09",
   "เมโทรซิสเต็มส์คอร์ปอเรชั่น|system&businessanalyst(outsource)": "2026-11-23",
   "เวิลด์อินฟินิตี้|เจ้าหน้าที่ด้านcybersecurity": "2026-12-22",
+  "เอคซเทนด์ไอทีรีซอร์ส|systemanalyst/businessanalyst(contract/outsource)": "2027-01-02",
   "เอซิสโปรเฟสชั่นนัลเซ็นเตอร์|cybersecurityconsultant": "2026-11-11",
   "แลนซิ่งบิสสิเนสซิสเต็มส์|businessanalyst(contarct)": "2026-12-03",
   "ไซเบอร์ตรอน|cybersecurityanalyst(usecasedeveloper)": "2026-11-11"
@@ -116,6 +117,7 @@
   "JobBKK:839181": "2026-11-10",
   "JobBKK:955839": "2026-11-16",
   "JobBKK:983241": "2026-11-11",
+  "JobThai:1003600": "2027-01-02",
   "JobThai:1153799": "2026-12-02",
   "JobThai:1192165": "2026-11-10",
   "JobThai:1263325": "2026-11-15",
@@ -262,6 +264,7 @@
   "JobThai:1937560": "2026-11-10",
   "JobThai:1937715": "2026-11-12",
   "JobThai:1937761": "2026-11-24",
+  "JobThai:1938131": "2027-01-02",
   "JobThai:1938403": "2026-11-21",
   "JobThai:1939428": "2026-12-07",
   "JobThai:1941182": "2026-11-10",
@@ -592,23 +595,6 @@
   "JobTopGun:j874-1963": "2026-11-12"
  },
  "stats": {
-  "2026-12-25": {
-   "JobBKK": {
-    "fail": 4,
-    "ok": 0,
-    "sent": 0
-   },
-   "JobThai": {
-    "fail": 0,
-    "ok": 4,
-    "sent": 1
-   },
-   "JobTopGun": {
-    "fail": 0,
-    "ok": 4,
-    "sent": 1
-   }
-  },
   "2026-12-26": {
    "JobBKK": {
     "fail": 5,
@@ -725,6 +711,23 @@
    "JobTopGun": {
     "fail": 0,
     "ok": 4,
+    "sent": 0
+   }
+  },
+  "2027-01-02": {
+   "JobBKK": {
+    "fail": 1,
+    "ok": 0,
+    "sent": 0
+   },
+   "JobThai": {
+    "fail": 0,
+    "ok": 1,
+    "sent": 1
+   },
+   "JobTopGun": {
+    "fail": 0,
+    "ok": 1,
     "sent": 0
    }
   }
